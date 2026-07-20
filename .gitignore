@@ -1,0 +1,18 @@
+# MATLAB
+*.asv
+*.m~
+*.mat
+slprj/
+
+# COMSOL recovery / temporales
+*.mph.recovery
+*.recovery
+
+# Figuras exportadas por los scripts
+*.png
+*.fig
+*.eps
+
+# Sistema
+.DS_Store
+Thumbs.db
