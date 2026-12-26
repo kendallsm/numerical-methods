@@ -1,4 +1,4 @@
-%Kendall Salazar Molina C17155
+%Kendall Salazar Molina
 %% PROBLEMA 2
 % Esfera metálica a 0 V, rodeada de cascarón dieléctrico (εr = 10,
 % radio externo Rd = 75 mm), entre placas a V = ±100 V.

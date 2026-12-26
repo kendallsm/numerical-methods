@@ -1,5 +1,5 @@
 clearvars;
-%Kendall Salazar Molina C17155
+%Kendall Salazar Molina
 %PROBLEMA 2
 R = 0.08;
 r = 0.03;

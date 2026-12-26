@@ -1,75 +1,34 @@
 # Numerical Methods
 
-Colección personal de código de **métodos numéricos** aplicados a problemas de
-física: integración numérica, ecuaciones diferenciales ordinarias y parciales,
-electrostática por elementos finitos y un proyecto de dinámica cuántica. El
-código está en **MATLAB** (con un caso de estudio en COMSOL) y está organizado
-**por tema**
-## Estructura
+**MATLAB** implementations of numerical methods applied to physics: integration, ordinary and partial differential equations, finite elements, and the dynamics of a two-spin quantum system. Most methods are written from scratch.
 
-```
-numerical-methods/
-├── integracion_numerica/               Simpson 2D adaptativo y Monte Carlo
-├── edos_runge_kutta/                   EDOs resueltas con Runge-Kutta 4
-├── edps_diferencias_finitas/           Laplace, Poisson y calor por diferencias finitas
-├── electrostatica_elementos_finitos/   Electrostática con la PDE Toolbox de MATLAB
-├── caso_estudio_comsol/                Modelos COMSOL, geometría CAD y resultados
-└── proyecto/                           Dinámica de dos espines (ecuación de Schrödinger)
-```
+## Highlight: two coupled spins
 
-## Contenido por tema
+[`proyecto/`](proyecto) solves the time-dependent Schrödinger equation with a 4th-order Runge-Kutta integrator written for the quantum state. The Hamiltonian couples two spins with periodic conditions in a transverse field:
 
-### `integracion_numerica/`
-Integración numérica en 2D y 3D.
-- `Int_Simpson_2D_adapt_variable.m` — función de Simpson 2D adaptativo con límites variables.
-- `integral_doble_simpson.m` — integral doble sobre una región circular usando Simpson 2D.
-- `momento_inercia_uniforme.m` — momento de inercia de una pieza con densidad uniforme.
-- `momento_inercia_densidad_variable.m` — el mismo cálculo con densidad variable.
-- `monte_carlo_3d.m` — integración por Monte Carlo en 3D.
+$$H = J \sum_{i} \sigma^z_i \sigma^z_{i+1} + g \sum_{i} \sigma^x_i$$
 
-### `edos_runge_kutta/`
-Ecuaciones diferenciales ordinarias con Runge-Kutta de 4.º orden.
-- `RK4.m` — implementación del integrador RK4 (para el oscilador).
-- `ode_primer_orden.m` — EDO de primer orden con solución analítica de referencia.
-- `van_der_pol.m` — oscilador de Van der Pol (EDO no lineal de 2.º orden).
-- `electron_campo_magnetico.m` — trayectoria de un electrón en un campo magnético.
-- `ode_no_lineal.m` — EDO no lineal forzada.
-- `oscilador_amortiguado.m` — oscilador con distintos amortiguamientos (usa `RK4.m`).
+Starting from the state "up, down", `schrodinger_2espines.m` plots the expectation value of each spin over time.
 
-### `edps_diferencias_finitas/`
-Ecuaciones diferenciales parciales por diferencias finitas.
-- `laplace_2d.m` — ecuación de Laplace 2D con condiciones de Dirichlet.
-- `poisson_2d.m` — ecuación de Poisson 2D con término fuente.
-- `laplace_placas_paralelas.m` — potencial entre placas por iteración.
-- `ecuacion_calor_1d.m` — ecuación de calor 1D (esquema explícito).
+## Contents
 
-### `electrostatica_elementos_finitos/`
-Electrostática resuelta con la **PDE Toolbox** de MATLAB (elementos finitos).
-- `esfera_dielectrica_2d.m` — esfera dieléctrica en un campo uniforme (2D).
-- `esfera_metalica_cascaron.m` — esfera metálica con cascarón dieléctrico.
-- `esfera_cerca_de_placa.m` — esfera metálica cerca de una placa.
-- `esfera_dielectrica_3d.m` — versión 3D de la esfera dieléctrica.
-- `canon_de_iones.m` — geometría importada (`ion_canon.stl`).
-- `condensador_coaxial.m` — condensador coaxial.
-- `barra_cu_fe_cu.m` — barra Cu–Fe–Cu en 3D.
-- Archivos `.stl` — geometrías usadas por los scripts.
+| Folder | Topic | Examples |
+|---|---|---|
+| [`integracion_numerica/`](integracion_numerica) | Numerical integration | Adaptive 2D Simpson with variable limits, 3D Monte Carlo, moments of inertia |
+| [`edos_runge_kutta/`](edos_runge_kutta) | Ordinary differential equations (RK4) | Van der Pol oscillator, damped oscillator, electron in a magnetic field |
+| [`edps_diferencias_finitas/`](edps_diferencias_finitas) | Partial differential equations (finite differences) | 2D Laplace and Poisson equations, 1D heat equation |
+| [`electrostatica_elementos_finitos/`](electrostatica_elementos_finitos) | Finite elements with the PDE Toolbox | Dielectric sphere in 2D and 3D, coaxial capacitor, ion gun, Cu–Fe–Cu bar |
+| [`caso_estudio_comsol/`](caso_estudio_comsol) | COMSOL case study | Magnetic field and sphere models, CAD geometry, results in PDF |
+| [`proyecto/`](proyecto) | Quantum dynamics | Two-spin system |
 
-### `caso_estudio_comsol/`
-Modelos de COMSOL, geometría CAD (Inventor/STEP) y PDFs con resultados del caso
-de estudio de campo magnético. **Nota:** contiene archivos binarios pesados (uno
-de ~12 MB).
+## Usage
 
-### `proyecto/`
-Proyecto: evolución temporal de un sistema de **dos espines** resolviendo la
-ecuación de Schrödinger con RK4.
-- `schrodinger_2espines.m` — script principal.
-- `RK4.m` — integrador RK4 (versión para el estado cuántico).
-- `hamiltonian.m` — construye el Hamiltoniano del sistema.
+Open a script in MATLAB from its own folder and press **Run**. Some scripts call functions or load geometry files (`RK4.m`, `*.stl`) from the same folder.
 
-## Requisitos
+| Requirement | Needed for |
+|---|---|
+| MATLAB | All `.m` scripts |
+| PDE Toolbox | `electrostatica_elementos_finitos/` |
+| COMSOL Multiphysics | `.mph` files (one is about 12 MB) |
 
-- **MATLAB**, con la **PDE Toolbox** para la carpeta de elementos finitos.
-- **COMSOL Multiphysics** para abrir los archivos `.mph` del caso de estudio.
-
-
-
+Code comments are in Spanish.

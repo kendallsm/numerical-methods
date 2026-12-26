@@ -1,4 +1,4 @@
-% Problema_2 Kendall Salazar Molina, C17155
+% Problema_2 Kendall Salazar Molina
 f = @(t, y, dy) [dy; (1-y^2)*dy - y]; %Función anonima, esta es la ecuación diferencial a resolver
 
 %Se definen las condiciones iniciales especificadas en el problema

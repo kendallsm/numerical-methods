@@ -1,4 +1,4 @@
-% Kendall Salazar Molina, C17155
+% Kendall Salazar Molina
 clear;
 clc;
 % DefiniMOS de la función a integrar en coordenadas cartesianas

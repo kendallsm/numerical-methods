@@ -1,4 +1,4 @@
-%%Problema 2 parte A Kendall Salazar  Molina C17155
+%%Problema 2 parte A Kendall Salazar  Molina
 clearvars;
 clc;
 

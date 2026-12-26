@@ -1,4 +1,4 @@
-%Problema_1 Kendall Salazar Molina, C17155
+%Problema_1 Kendall Salazar Molina
 clearvars;
 clc;
 f = @(t, y) -t*y + (4*t)/y; %Función anonima, esta es la ecuación diferencial a resolver

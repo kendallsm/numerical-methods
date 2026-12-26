@@ -1,4 +1,4 @@
-clearvars; %Kendall Salazar Molina C17155
+clearvars; %Kendall Salazar Molina
 %----------------------------------------------------------------------
 % PROBLEMA 1:
 % Esfera de radio R = 50 mm con εr = 10 entre placas a V = ±100 V

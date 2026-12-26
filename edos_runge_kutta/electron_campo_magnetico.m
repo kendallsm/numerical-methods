@@ -1,4 +1,4 @@
-%Problema_3 Kendall Salazar Molina, C17155
+%Problema_3 Kendall Salazar Molina
 clearvars;
 clc,
 q = -1.602e-19; % carga del electrón en coulombs

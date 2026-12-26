@@ -1,4 +1,4 @@
-%Kendall Salazar Molina C17155
+%Kendall Salazar Molina
 clearvars;
 %PROBLEMA 3
 

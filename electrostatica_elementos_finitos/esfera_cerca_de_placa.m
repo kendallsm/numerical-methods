@@ -1,5 +1,5 @@
 clearvars;
-%Kendall Salazar Molina C17155
+%Kendall Salazar Molina
 %Geometria
 Lg = 0.2; 
 Hg = 0.2;

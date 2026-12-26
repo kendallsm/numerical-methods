@@ -1,4 +1,4 @@
-%Kendall Salazar Molina C17155
+%Kendall Salazar Molina
 %(Problema 1)
 clearvars; close all; clc;
 

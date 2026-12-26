@@ -1,4 +1,4 @@
-% problema_4.m Kendall Salazar Molina C17155
+% problema_4.m Kendall Salazar Molina
 clearvars;
 
 % Parámetros dados

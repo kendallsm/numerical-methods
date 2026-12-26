@@ -1,4 +1,4 @@
-%%problema3 Kendall Salazar Molina C17155
+%%problema3 Kendall Salazar Molina
 clear;
 clc;
 % Escribimos nuestra funcion como la derivada despejada

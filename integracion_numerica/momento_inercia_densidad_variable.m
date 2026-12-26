@@ -1,4 +1,4 @@
-%Kendall Salazar Molin C17155
+%Kendall Salazar Molin
 
 clearvars;
 clc;

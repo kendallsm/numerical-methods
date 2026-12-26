@@ -1,4 +1,4 @@
-%Problema 1 Kendall Salazar Molina C17155
+%Problema 1 Kendall Salazar Molina
 clearvars;
 gm = fegeometry('ion_canon.stl');
 figure(1)
